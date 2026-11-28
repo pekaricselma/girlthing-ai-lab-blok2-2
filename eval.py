@@ -42,7 +42,7 @@ def judge(pitanje, ocekivano, odgovor):
 
 
 def main():
-    index = rag.load_or_build_index(client, ROOT / "data", ROOT / "index.npz")
+    index = rag.load_or_build_index(client, ROOT / "movie_data", ROOT / "index.npz")
     tests = json.load(open(ROOT / "test_set.json", encoding="utf-8"))
 
     # 1. Retrieval

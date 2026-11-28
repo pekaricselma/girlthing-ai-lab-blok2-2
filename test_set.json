@@ -1,6 +1,6 @@
 [
   {"pitanje": "Who directed Inception?", "ocekivano": "Christopher Nolan", "izvor": "11_movie_recommendation_catalog.pdf"},
-  {"pitanje": "Who directed Inception?", "ocekivano": "Romance, Drama", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "What genre is the movie Inception?", "ocekivano": "Romance, Drama", "izvor": "11_movie_recommendation_catalog.pdf"},
   {"pitanje": "In which year was Interstellar released?", "ocekivano": "2014", "izvor": "11_movie_recommendation_catalog.pdf"},
   {"pitanje": "Who are the main actors in The Devil Wears Prada?", "ocekivano": "Meryl Streep and Anne Hathaway", "izvor": "11_movie_recommendation_catalog.pdf"},
   {"pitanje": "Recommend a science fiction movie directed by Christopher Nolan.", "ocekivano": "Inception or Interstellar", "izvor": "11_movie_recommendation_catalog.pdf"},
