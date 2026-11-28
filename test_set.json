@@ -1,0 +1,12 @@
+[
+  {"pitanje": "Who directed Inception?", "ocekivano": "Christopher Nolan", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "Who directed Inception?", "ocekivano": "Romance, Drama", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "In which year was Interstellar released?", "ocekivano": "2014", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "Who are the main actors in The Devil Wears Prada?", "ocekivano": "Meryl Streep and Anne Hathaway", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "Recommend a science fiction movie directed by Christopher Nolan.", "ocekivano": "Inception or Interstellar", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "What is the movie The Notebook about?", "ocekivano": "A romantic story about Noah and Allie, whose relationship faces social differences and other challenges.", "izvor": "11_movie_recommendation_catalog.pdf"},
+  {"pitanje": "Recommend an animated movie for families.", "ocekivano": "Finding Nemo or Toy Story", "izvor": "07_animated_movies_for_families.pdf"},
+  {"pitanje": "What is the difference between a thriller and a horror movie?", "ocekivano": "Thrillers focus on suspense and tension, while horror movies aim to create fear.", "izvor": "01_movie_genres_and_their_characteristics.pdf"},
+  {"pitanje": "What is the current Netflix subscription price in Bosnia and Herzegovina?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""},
+  {"pitanje": "Which movie is currently the most watched on Netflix?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""}
+]
